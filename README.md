@@ -118,10 +118,10 @@ I've led a **21-agent LangGraph platform for the Indian Army**, owned an **agent
 
 | | |
 |---|---|
-| 🟦 Azure AI Apps and Agents Developer Associate · **Microsoft** | 🤖 Multi-Agent AI Systems · **CrewAI** |
-| 🔷 LangChain & Vector Databases in Production · **Intel** | 💬 ChatGPT for Business · **OpenAI** |
-| 🧩 Build Chat Apps with OpenAI & LangChain · **365 DataScience** | 📚 RAG for Production with LangChain & LlamaIndex · **Intel / Activeloop** |
-| 🛠️ Data Software Engineering · **IBM** | |
+| 🟦 Azure AI Apps and Agents Developer Associate · **Microsoft** | 🟧 Claude Network Partner · **Anthropic** |
+| 🔷 LangChain & Vector Databases in Production · **Intel** | 🤖 Multi-Agent AI Systems · **CrewAI** |
+| 💬 ChatGPT for Business · **OpenAI** | 🧩 Build Chat Apps with OpenAI & LangChain · **365 DataScience** |
+| 📚 RAG for Production with LangChain & LlamaIndex · **Intel / Activeloop** | 🛠️ Data Software Engineering · **IBM** |
 
 ## 🎤 Community & achievements
 
